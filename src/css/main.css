@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+@font-face {
+    font-family: Yekan;
+    src: url(../fonts/iranyekan/Qs_Iranyekan\ light.ttf);
+}
+
+@theme{
+    --font-yekan:Yekan
+}
+
