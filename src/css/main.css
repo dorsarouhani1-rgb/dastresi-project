@@ -17,18 +17,20 @@ html, body{
 /* استایل دکمه‌های ناوبری */
 .swiper-button-next,
 .swiper-button-prev {
-  width: 50px !important;
-  height: 50px !important;
-  background: rgba(0, 0, 0, 0.4) !important;
+  width: 40px !important;
+  height: 40px !important;
+  background: white !important;
   border-radius: 50% !important;
-  color: white !important;
+  color: rgb(156, 155, 155) !important;
+  font-weight: bold;
   transition: all 0.3s;
 }
 
 .swiper-button-next:after,
 .swiper-button-prev:after {
-  font-size: 20px !important;
+  font-size: 15px !important;
 }
+
 
 /* نقاط pagination */
 .swiper-pagination-bullet {
@@ -43,5 +45,3 @@ html, body{
   opacity: 1 !important;
   transform: scale(1.3);
 }
-
-
