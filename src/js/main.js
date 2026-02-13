@@ -200,3 +200,67 @@ document.addEventListener('DOMContentLoaded', function () {
     }, 500);
   });
 });
+
+
+//new-slider
+document.addEventListener('DOMContentLoaded', function () {
+  var swiper = new Swiper(".myNew", {
+    // پایه: موبایل خیلی کوچک
+    slidesPerView: 4,
+    spaceBetween: 3,
+
+    // responsive breakpoints
+    breakpoints: {
+      640: {                    // sm+
+        slidesPerView: 4,
+        spaceBetween: 3,
+      },
+      768: {                    // md+
+        slidesPerView: 4,
+        spaceBetween: 4,
+      },
+      1024: {                   // lg+ (دقیقاً ۶ تا)
+        slidesPerView: 4,
+        spaceBetween: 4,
+      },
+      1280: {                   // xl+
+        slidesPerView: 4,
+        spaceBetween: 8,
+      },
+      1536: {                   // 2xl+
+        slidesPerView: 4,
+        spaceBetween: 8,
+      }
+    },
+
+    loop: true,
+
+    autoplay: {
+      delay: 2800,
+      disableOnInteraction: false,
+      pauseOnMouseEnter: true,
+    },
+
+    speed: 200,
+
+    rtl: true,
+
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+
+    loopedSlides: 10,
+
+    observer: true,
+    observeParents: true,
+    observeSlideChildren: true,
+  });
+
+  window.addEventListener('load', function () {
+    setTimeout(() => {
+      swiper.update();
+      swiper.autoplay.start();
+    }, 500);
+  });
+});
