@@ -1,5 +1,6 @@
-
- //desktop-menu-hover
+ 
+ 
+//desktop-menu-hover
   const menus = document.querySelectorAll('.relative.group');
 
   menus.forEach(wrapper => {
@@ -27,7 +28,6 @@
 const mobileMenu = document.querySelector(".submenu");
 const submenus = document.querySelectorAll(".submenu-items");
 
-// تابع بستن کل منو + همه ساب‌منوها
 function closeAllMenus() {
   mobileMenu.classList.add("hidden");
 
@@ -36,28 +36,23 @@ function closeAllMenus() {
   });
 }
 
-// باز و بسته شدن منوی اصلی
 menuBtn.addEventListener("click", function (e) {
   e.stopPropagation();
   mobileMenu.classList.toggle("hidden");
 });
 
-// جلوگیری از بسته شدن وقتی داخل منو کلیک می‌شود
 mobileMenu.addEventListener("click", function (e) {
   e.stopPropagation();
 });
 
-// بستن منو با کلیک بیرون
 document.addEventListener("click", function () {
   closeAllMenus();
 });
 
-// بستن منو وقتی موس خارج شد
 mobileMenu.addEventListener("mouseleave", function () {
   closeAllMenus();
 });
 
-// ساب‌منوها
 const menuItems = document.querySelectorAll(".menu-item");
 
 menuItems.forEach((item) => {
@@ -75,4 +70,73 @@ menuItems.forEach((item) => {
 
 
 
+// advertisement-slider
+document.addEventListener('DOMContentLoaded', function () {
+  const swiper = new Swiper('.mySwiper', {
+    direction: 'horizontal',      
+    loop: true,                   
+    autoplay: {
+      delay: 4000,                
+      disableOnInteraction: false, 
+    },
+    speed: 800,                   
+
+    effect: 'fade',               
+    fadeEffect: {
+      crossFade: true             
+    },
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,          
+    },
+
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+
+    rtl: true,
+
+  });
+});
+
+
+//off-products-timer
+// تایمر ۱۲ ساعته (به ثانیه)
+let timeLeft = 12 * 60 * 60; // 12 ساعت = 43200 ثانیه
+
+const hoursEl = document.getElementById("hours");
+const minutesEl = document.getElementById("minutes");
+const secondsEl = document.getElementById("seconds");
+const finishedEl = document.getElementById("timer-finished");
+
+if (hoursEl && minutesEl && secondsEl) {
+  function updateTimer() {
+    if (timeLeft <= 0) {
+      hoursEl.textContent = "00";
+      minutesEl.textContent = "00";
+      secondsEl.textContent = "00";
+      finishedEl.classList.remove("hidden");
+      clearInterval(timerInterval);
+      return;
+    }
+
+    const hours = Math.floor(timeLeft / 3600);
+    const minutes = Math.floor((timeLeft % 3600) / 60);
+    const seconds = timeLeft % 60;
+
+    hoursEl.textContent = hours.toString().padStart(2, "0");
+    minutesEl.textContent = minutes.toString().padStart(2, "0");
+    secondsEl.textContent = seconds.toString().padStart(2, "0");
+
+    timeLeft--;
+  }
+
+  updateTimer();
+
+  const timerInterval = setInterval(updateTimer, 1000);
+}
+
+
+//categories-slider
 

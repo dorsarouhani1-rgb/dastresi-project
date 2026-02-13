@@ -10,4 +10,38 @@
 @theme{
     --font-yekan:Yekan
 }
+html, body{
+  overflow-x: hidden;
+}
+
+/* استایل دکمه‌های ناوبری */
+.swiper-button-next,
+.swiper-button-prev {
+  width: 50px !important;
+  height: 50px !important;
+  background: rgba(0, 0, 0, 0.4) !important;
+  border-radius: 50% !important;
+  color: white !important;
+  transition: all 0.3s;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  font-size: 20px !important;
+}
+
+/* نقاط pagination */
+.swiper-pagination-bullet {
+  background: white !important;
+  opacity: 0.6 !important;
+  width: 10px ;
+  height: 10px ;
+}
+
+.swiper-pagination-bullet-active {
+  background: white !important;
+  opacity: 1 !important;
+  transform: scale(1.3);
+}
+
 
