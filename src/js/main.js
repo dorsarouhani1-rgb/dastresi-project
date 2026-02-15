@@ -145,7 +145,6 @@ document.addEventListener('DOMContentLoaded', function () {
     slidesPerView: 4,
     spaceBetween: 12,
 
-    // responsive breakpoints
     breakpoints: {
       640: {                    // sm+
         slidesPerView: 5,
@@ -209,7 +208,6 @@ document.addEventListener('DOMContentLoaded', function () {
     slidesPerView: 4,
     spaceBetween: 3,
 
-    // responsive breakpoints
     breakpoints: {
       640: {                    // sm+
         slidesPerView: 4,
@@ -264,3 +262,146 @@ document.addEventListener('DOMContentLoaded', function () {
     }, 500);
   });
 });
+
+
+//popular-brands-slider
+document.addEventListener('DOMContentLoaded', function () {
+  var swiper = new Swiper(".myBrands", {
+    // پایه: موبایل خیلی کوچک
+    slidesPerView: 6,
+    spaceBetween: 12,
+
+    breakpoints: {
+      640: {                    // sm+
+        slidesPerView: 6,
+        spaceBetween: 14,
+      },
+      768: {                    // md+
+        slidesPerView: 6,
+        spaceBetween: 24,
+      },
+      1024: {                   // lg+ (دقیقاً ۶ تا)
+        slidesPerView: 6,
+        spaceBetween: 24,
+      },
+      1280: {                   // xl+
+        slidesPerView: 6,
+        spaceBetween: 28,
+      },
+      1536: {                   // 2xl+
+        slidesPerView: 6,
+        spaceBetween: 32,
+      }
+    },
+
+    loop: true,
+
+    autoplay: {
+      delay: 2800,
+      disableOnInteraction: false,
+      pauseOnMouseEnter: true,
+    },
+
+    speed: 200,
+
+    rtl: true,
+
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+
+    loopedSlides: 10,
+
+    observer: true,
+    observeParents: true,
+    observeSlideChildren: true,
+  });
+
+  window.addEventListener('load', function () {
+    setTimeout(() => {
+      swiper.update();
+      swiper.autoplay.start();
+    }, 500);
+  });
+});
+
+
+
+//latest-articles-slider
+var swiper = new Swiper(".myArticles", {
+  // تعداد همزمان در دسکتاپ
+  slidesPerView: 2,
+  spaceBetween: 24,           // برای عرض تقریبی ۲۹۶px هر اسلاید
+
+  // responsive
+  breakpoints: {
+    640: {                    // sm+
+        slidesPerView: 2,
+        spaceBetween: 14,
+      },
+      768: {                    // md+
+        slidesPerView: 3,
+        spaceBetween: 24,
+      },
+    1024: {
+      slidesPerView: 4,
+      spaceBetween: 24,
+    },
+    1280: {
+      slidesPerView: 4,
+      spaceBetween: 28,
+    }
+  },
+
+  loop: true,
+
+  // اتوپلی: یک به یک حرکت کنه (مثل قبلی‌ها)
+  autoplay: {
+    delay: 3000,
+    disableOnInteraction: false,
+    pauseOnMouseEnter: true,
+  },
+
+  speed: 200,
+
+  // Pagination فقط ۲ نقطه (هر نقطه ۴ اسلاید)
+  pagination: {
+    el: ".swiper-pagination",
+    clickable: true,
+  },
+  
+
+ 
+
+  rtl: true,
+
+  navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev",
+  },
+
+  observer: true,
+  observeParents: true,
+});
+
+
+//back-to-top-button
+const backToTopBtn = document.getElementById('back-to-top');
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 300) {
+      backToTopBtn.classList.remove('opacity-0', 'invisible');
+      backToTopBtn.classList.add('opacity-100', 'visible');
+    } else {
+      backToTopBtn.classList.add('opacity-0', 'invisible');
+      backToTopBtn.classList.remove('opacity-100', 'visible');
+    }
+  });
+
+  backToTopBtn.addEventListener('click', () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'  // اسکرول نرم
+    });
+  });
