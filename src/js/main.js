@@ -332,7 +332,7 @@ document.addEventListener('DOMContentLoaded', function () {
 var swiper = new Swiper(".myArticles", {
   // تعداد همزمان در دسکتاپ
   slidesPerView: 2,
-  spaceBetween: 24,           // برای عرض تقریبی ۲۹۶px هر اسلاید
+  spaceBetween: 24,           
 
   // responsive
   breakpoints: {
@@ -365,7 +365,7 @@ var swiper = new Swiper(".myArticles", {
 
   speed: 200,
 
-  // Pagination فقط ۲ نقطه (هر نقطه ۴ اسلاید)
+  // Pagination 
   pagination: {
     el: ".swiper-pagination",
     clickable: true,
@@ -402,6 +402,6 @@ const backToTopBtn = document.getElementById('back-to-top');
   backToTopBtn.addEventListener('click', () => {
     window.scrollTo({
       top: 0,
-      behavior: 'smooth'  // اسکرول نرم
+      behavior: 'smooth'  
     });
   });
