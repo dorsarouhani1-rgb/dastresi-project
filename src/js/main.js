@@ -405,3 +405,70 @@ const backToTopBtn = document.getElementById('back-to-top');
       behavior: 'smooth'  
     });
   });
+
+
+
+  // about-slider
+document.addEventListener('DOMContentLoaded', function () {
+  var swiper = new Swiper(".myAbout", {
+    slidesPerView: 2,
+    spaceBetween: 12,
+
+    breakpoints: {
+      640: {
+        slidesPerView: 2,
+        spaceBetween: 14,
+      },
+      768: {
+        slidesPerView: 2,
+        spaceBetween: 24,
+      },
+      1024: {
+        slidesPerView: 2,
+        spaceBetween: 24,
+      },
+      1280: {
+        slidesPerView: 2,
+        spaceBetween: 28,
+      },
+      1536: {
+        slidesPerView: 2,
+        spaceBetween: 32,
+      }
+    },
+
+    loop: true,
+
+    autoplay: {
+      delay: 3500,               
+      disableOnInteraction: false,
+      pauseOnMouseEnter: true,
+      waitForTransition: true,   
+    },
+
+    speed: 100,                   
+
+    cssMode: true,                
+
+    rtl: true,
+
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+
+    loopedSlides: 10,
+
+    observer: true,
+    observeParents: true,
+    observeSlideChildren: true,
+  });
+
+
+  window.addEventListener('load', function () {
+    setTimeout(() => {
+      swiper.update();
+      swiper.autoplay.start();
+    }, 500);
+  });
+});
