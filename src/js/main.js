@@ -142,12 +142,12 @@ if (hoursEl && minutesEl && secondsEl) {
 document.addEventListener('DOMContentLoaded', function () {
   var swiper = new Swiper(".myCategory", {
     // پایه: موبایل خیلی کوچک
-    slidesPerView: 4,
+    slidesPerView: 3,
     spaceBetween: 12,
 
     breakpoints: {
       640: {                    // sm+
-        slidesPerView: 5,
+        slidesPerView: 4,
         spaceBetween: 14,
       },
       768: {                    // md+
@@ -205,16 +205,16 @@ document.addEventListener('DOMContentLoaded', function () {
 document.addEventListener('DOMContentLoaded', function () {
   var swiper = new Swiper(".myNew", {
     // پایه: موبایل خیلی کوچک
-    slidesPerView: 4,
+    slidesPerView: 2,
     spaceBetween: 3,
 
     breakpoints: {
       640: {                    // sm+
-        slidesPerView: 4,
+        slidesPerView: 3,
         spaceBetween: 3,
       },
       768: {                    // md+
-        slidesPerView: 4,
+        slidesPerView: 3,
         spaceBetween: 4,
       },
       1024: {                   // lg+ (دقیقاً ۶ تا)
@@ -268,20 +268,20 @@ document.addEventListener('DOMContentLoaded', function () {
 document.addEventListener('DOMContentLoaded', function () {
   var swiper = new Swiper(".myBrands", {
     // پایه: موبایل خیلی کوچک
-    slidesPerView: 6,
+    slidesPerView: 3,
     spaceBetween: 12,
 
     breakpoints: {
       640: {                    // sm+
-        slidesPerView: 6,
+        slidesPerView: 4,
         spaceBetween: 14,
       },
       768: {                    // md+
-        slidesPerView: 6,
+        slidesPerView: 5,
         spaceBetween: 24,
       },
       1024: {                   // lg+ (دقیقاً ۶ تا)
-        slidesPerView: 6,
+        slidesPerView: 5,
         spaceBetween: 24,
       },
       1280: {                   // xl+
